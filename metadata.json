@@ -1,0 +1,8 @@
+{
+  "name": "Kandinsky AI Experience",
+  "description": "An inclusive web app featuring an AI chatbot and a Kandinsky avatar to explore abstract art. Designed for accessibility with Easy to Read content, voice input, and text-to-speech.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
